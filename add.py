@@ -1,0 +1,15 @@
+def plus_one(digits):
+    n = len(digits)
+    for i in range(n - 1, -1, -1):
+        if digits[i] < 9:
+            digits[i] += 1
+            return digits
+        digits[i] = 0
+    
+    return [1] + digits
+
+num = input("Enter digits separated by space: ")
+digits = list(map(int, num.split()))
+result = plus_one(digits)
+print("Output:", result)
+
